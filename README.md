@@ -2,6 +2,10 @@
 
 A responsive personal profile card built with Next.js App Router, TypeScript and Tailwind CSS. It includes animated ASCII portraits, light and dark themes, a cycling role title, skill and project lists, profile links, resume download and email copying.
 
+## Live demo
+
+Open the [Vaidic Jain profile card](https://avefoldassignment-gamma.vercel.app/) on Vercel to view the deployed app.
+
 ## Requirements
 
 - Node.js 20.9 or newer with npm
